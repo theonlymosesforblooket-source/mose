@@ -1,0 +1,2 @@
+# mose
+my AI idea
